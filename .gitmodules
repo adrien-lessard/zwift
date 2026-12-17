@@ -1,0 +1,6 @@
+[submodule "netbrain-zwift"]
+	path = netbrain-zwift
+	url = https://github.com/netbrain/zwift.git
+[submodule "qdomyos-zwift"]
+	path = qdomyos-zwift
+	url = https://github.com/cagnulein/qdomyos-zwift.git

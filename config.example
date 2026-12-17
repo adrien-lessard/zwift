@@ -1,0 +1,4 @@
+# Copy to ~/.config/zwift/config
+
+# Host networking so Zwift finds the QZ Direct Connect trainer over mDNS
+NETWORKING=host
